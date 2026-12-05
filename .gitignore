@@ -1,0 +1,26 @@
+# Local Claude Code settings
+.claude/settings.local.json
+
+# AI tooling (each developer installs locally)
+.claude/
+skills-lock.json
+
+# Secrets (SEC-08): keep only the example file in Git
+.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# .NET build output
+bin/
+obj/
+
+# Node / Next.js
+node_modules/
+.next/
+
+# Editors and OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
