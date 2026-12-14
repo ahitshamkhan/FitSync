@@ -24,3 +24,6 @@ node_modules/
 .vscode/
 .idea/
 Thumbs.db
+
+
+docs/

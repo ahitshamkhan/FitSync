@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitSync — Create account</title>
+<script src="../_runtime/react.js"></script>
+<script src="../_runtime/react-dom.js"></script>
+<script src="../_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0E0E10}
+a{color:#FF6B2C;text-decoration:none;font-weight:600}a:hover{color:#FF8A55;text-decoration:underline}
+*:focus-visible{outline:2px solid #FF6B2C;outline-offset:2px}
+.inp{width:100%;height:48px;box-sizing:border-box;padding:0 14px 0 44px;background:#1F1F23;border:1px solid #2A2A2F;border-radius:12px;color:#F5F5F5;font:400 15px Inter,sans-serif;outline:none;transition:border-color .15s,box-shadow .15s}
+.inp::placeholder{color:#8E8E95}
+.inp:focus{border-color:#FF6B2C;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.inp:disabled{color:#5C5C63;cursor:not-allowed}
+.num{width:132px;height:52px;box-sizing:border-box;padding:0 12px;background:#17171A;border:1px solid #2A2A2F;border-radius:12px;color:#F5F5F5;font:700 30px 'Roboto Condensed',sans-serif;text-align:right;outline:none;transition:border-color .15s,box-shadow .15s}
+.num:focus{border-color:#FF6B2C;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.num.warn{border-color:#F5A524}
+.btn-p{transition:background-color .15s}
+.btn-p:hover{background:#FF8247 !important}
+.btn-t:hover{background:#1F1F23 !important}
+.btn-s{transition:background-color .15s,border-color .15s}
+.btn-s:hover{background:#26262B !important;border-color:#3A3A40 !important}
+.icon-btn:hover{background:#2A2A2F !important;color:#F5F5F5 !important}
+.top-btn:hover{background:#1F1F23 !important;border-color:#3A3A40 !important}
+.seg:hover{color:#F5F5F5 !important}
+.chk{width:18px;height:18px;margin:2px 0 0;accent-color:#FF6B2C;flex-shrink:0;cursor:pointer}
+@media (max-width: 900px){.auth-left{display:none !important}.auth-frame{border:0 !important;background:transparent !important;box-shadow:none !important;width:100% !important;margin-top:0 !important}.auth-right{padding:16px 20px 32px !important;border-left:0 !important}}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 100vh; display: flex; flex-direction: column; background-color: #0E0E10; background-image: radial-gradient(ellipse 60% 40% at 50% 0%, rgba(255,107,44,0.08), rgba(255,107,44,0) 70%), linear-gradient(rgba(255,255,255,0.025) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.025) 1px, transparent 1px); background-size: auto, 120px 120px, 120px 120px; color: #F5F5F5; font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased">
+<header style="display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 32px">
+<a href="#" aria-label="FitSync home" style="display: flex; align-items: center; gap: 10px; color: #F5F5F5; text-decoration: none">
+<span style="width: 34px; height: 34px; border-radius: 10px; background: #FF6B2C; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0E0E10" stroke-width="2.4" stroke-linecap="round"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"></path></svg></span>
+<span style="font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 26px; letter-spacing: 0.03em; text-transform: uppercase">FitSync</span>
+</a>
+<div style="display: flex; align-items: center; gap: 10px">
+<button class="top-btn" type="button" aria-label="Language: English" style="height: 44px; padding: 0 14px; display: flex; align-items: center; gap: 8px; background: #17171A; border: 1px solid #2A2A2F; border-radius: 12px; color: #F5F5F5; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20M2 12h20"></path></svg>EN
+<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg>
+</button>
+<button class="top-btn" type="button" aria-label="Switch to light theme" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; background: #17171A; border: 1px solid #2A2A2F; border-radius: 12px; color: #F5F5F5; cursor: pointer">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg>
+</button>
+</div>
+</header>
+<main class="auth-frame" style="width: calc(100% - 64px); max-width: 1240px; margin: 4px auto 0; border: 1px solid #2A2A2F; border-radius: 24px; background: #121214; box-shadow: 0 30px 80px rgba(0,0,0,0.45); display: flex; overflow: hidden; box-sizing: border-box">
+<aside class="auth-left" aria-hidden="true" style="position: relative; flex: 1 1 50%; min-width: 0; min-height: 680px; overflow: hidden; background: #0A0A0C">
+<img src="../assets/33c557d67271486895f062abbadda2dc.png" alt="" style="position: absolute; right: -70px; bottom: -40px; height: 108%; width: auto; filter: brightness(0.62) contrast(1.15) saturate(0.85)">
+<div style="position: absolute; inset: 0; background: radial-gradient(ellipse 45% 40% at 85% 12%, rgba(255,107,44,0.22), rgba(255,107,44,0) 70%), radial-gradient(ellipse 50% 40% at 90% 95%, rgba(31,181,163,0.2), rgba(31,181,163,0) 70%), linear-gradient(90deg, #0A0A0C 0%, rgba(10,10,12,0.92) 32%, rgba(10,10,12,0.35) 62%, rgba(10,10,12,0.15) 100%), linear-gradient(0deg, rgba(10,10,12,0.9) 0%, rgba(10,10,12,0) 40%)"></div>
+<div style="position: absolute; top: 4px; left: 4px; width: 300px; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: 64px; gap: 8px; -webkit-mask-image: radial-gradient(ellipse at 0% 0%, #000 30%, transparent 75%); mask-image: radial-gradient(ellipse at 0% 0%, #000 30%, transparent 75%)"><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span><span style="border: 1px solid rgba(255,255,255,0.06); border-radius: 14px"></span></div>
+<svg width="150" height="40" viewBox="0 0 150 40" fill="none" style="position: absolute; top: 150px; left: 140px"><path d="M0 22h58l6-12 7 24 6-30 6 18h67" stroke="#FF6B2C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<span style="position: absolute; top: 220px; left: 52px; width: 26px; height: 26px; border-radius: 999px; background: #1FB5A3; filter: blur(8px); opacity: 0.7"></span>
+<div style="position: absolute; left: 44px; right: 44px; bottom: 40px">
+<p style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 56px; line-height: 0.95; text-transform: uppercase; color: #F5F5F5">Train in sync<br><span style="color: #FF6B2C">with</span> you</p>
+<p style="margin: 16px 0 0; max-width: 340px; font-size: 16px; line-height: 1.55; color: #C9C9CE">Your workouts, payments and daily targets, all in one place.</p>
+<ul style="margin: 28px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 20px; max-width: 340px">
+<li style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 999px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: rgba(255,107,44,0.08); border: 1px solid rgba(255,107,44,0.35); color: #FF6B2C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"></path><path d="M8 17v-4M13 17V8M18 17v-7"></path></svg></span>
+<span><span style="display: block; font-size: 16px; font-weight: 700; color: #F5F5F5">Track progress</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 1.5; color: #B4B4BA">Log every session and see real results.</span></span>
+</li>
+<li style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 999px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: rgba(255,107,44,0.08); border: 1px solid rgba(255,107,44,0.35); color: #FF6B2C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9z"></path></svg></span>
+<span><span style="display: block; font-size: 16px; font-weight: 700; color: #F5F5F5">Hit daily targets</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 1.5; color: #B4B4BA">Calories, water and steps in one view.</span></span>
+</li>
+<li style="display: flex; align-items: flex-start; gap: 16px">
+<span aria-hidden="true" style="width: 48px; height: 48px; border-radius: 999px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: rgba(255,107,44,0.08); border: 1px solid rgba(255,107,44,0.35); color: #FF6B2C"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="5" rx="2"></rect><path d="M2 10h20"></path></svg></span>
+<span><span style="display: block; font-size: 16px; font-weight: 700; color: #F5F5F5">Pay with ease</span><span style="display: block; margin-top: 2px; font-size: 14px; line-height: 1.5; color: #B4B4BA">See what is paid and what is due.</span></span>
+</li>
+</ul>
+<div style="margin-top: 28px; display: flex; align-items: center; gap: 8px"><span style="width: 8px; height: 8px; border-radius: 999px; background: #5C5C63"></span><span style="width: 22px; height: 8px; border-radius: 999px; background: #FF6B2C"></span><span style="width: 8px; height: 8px; border-radius: 999px; background: #5C5C63"></span><span style="width: 8px; height: 8px; border-radius: 999px; background: #5C5C63"></span></div>
+</div>
+</aside>
+<section class="auth-right" style="flex: 1 1 50%; min-width: 0; display: flex; align-items: center; justify-content: center; padding: 48px 56px; box-sizing: border-box; border-left: 1px solid #2A2A2F">
+<form onSubmit="{{noSubmit}}" style="width: 100%; max-width: 440px">
+<p style="margin: 0 0 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #9B9BA1">Members only</p>
+<h1 style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 44px; line-height: 1; text-transform: uppercase">Create your account</h1>
+<p style="margin: 8px 0 0; font-size: 15px; color: #9B9BA1">It takes less than a minute.</p>
+
+<div style="margin-top: 32px">
+<label for="reg-name" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px">Full name</label>
+<div style="position: relative">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 14px; top: 15px"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg>
+<input id="reg-name" class="inp" type="text" autocomplete="name" placeholder="e.g. Sara Khan">
+</div>
+<div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<div style="margin-top: 4px">
+<label for="reg-email" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px">Email</label>
+<div style="position: relative">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 14px; top: 15px"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg>
+<input id="reg-email" class="inp" type="email" autocomplete="email" placeholder="you@example.com">
+</div>
+<div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<div style="margin-top: 4px">
+<label for="reg-pw" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px">Password</label>
+<div style="position: relative">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 14px; top: 15px"><rect width="18" height="11" x="3" y="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+<input id="reg-pw" class="inp" type="{{pwType}}" autocomplete="new-password" placeholder="Create a password" aria-describedby="reg-pw-hint" style="padding-right: 52px">
+<button class="icon-btn" type="button" aria-label="{{eyeLabel}}" aria-pressed="{{shown}}" onClick="{{toggle}}" style="position: absolute; right: 4px; top: 4px; width: 40px; height: 40px; border: 0; border-radius: 10px; background: transparent; color: #9B9BA1; cursor: pointer; display: flex; align-items: center; justify-content: center">
+<sc-if value="{{hidden}}" hint-placeholder-val="{{ true }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"></path><circle cx="12" cy="12" r="3"></circle></svg></sc-if>
+<sc-if value="{{shown}}" hint-placeholder-val="{{ false }}"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10.73 5.08a10.74 10.74 0 0 1 11.2 6.57 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-1.44 2.49"></path><path d="M14.08 14.16a3 3 0 0 1-4.24-4.24"></path><path d="M17.48 17.5a10.75 10.75 0 0 1-15.42-5.15 1 1 0 0 1 0-.7 10.75 10.75 0 0 1 4.45-5.14"></path><path d="m2 2 20 20"></path></svg></sc-if>
+</button>
+</div>
+<ul id="reg-pw-hint" style="margin: 8px 0 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.6; color: #9B9BA1">
+<li style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 999px; background: #5C5C63"></span>At least 8 characters</li>
+<li style="display: flex; align-items: center; gap: 8px"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 999px; background: #5C5C63"></span>At least one letter and one number</li>
+</ul>
+<div style="min-height: 20px; margin-top: 4px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<div style="margin-top: 4px">
+<label for="reg-dob" style="display: block; font-size: 14px; font-weight: 500; margin-bottom: 8px">Date of birth</label>
+<div style="position: relative">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#9B9BA1" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="position: absolute; left: 14px; top: 15px"><rect width="18" height="18" x="3" y="4" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+<input id="reg-dob" class="inp" type="text" autocomplete="bday" placeholder="e.g. 14 Dec 2000">
+</div>
+<div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<div style="margin-top: 4px">
+<p id="reg-gender" style="margin: 0 0 8px; font-size: 14px; font-weight: 500">Gender</p>
+<div role="radiogroup" aria-labelledby="reg-gender" style="display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) minmax(0, 1.5fr); gap: 4px; padding: 4px; background: #1F1F23; border: 1px solid #2A2A2F; border-radius: 999px">
+<sc-for list="{{genders}}" as="g" hint-placeholder-count="3">
+<sc-if value="{{g.on}}" hint-placeholder-val="{{ false }}"><button type="button" role="radio" aria-checked="true" onClick="{{g.pick}}" style="height: 40px; border: 0; border-radius: 999px; background: #34343A; color: #F5F5F5; font-family: Inter, sans-serif; font-size: 14px; font-weight: 600; cursor: pointer; box-shadow: 0 2px 6px rgba(0,0,0,0.3)">{{g.label}}</button></sc-if>
+<sc-if value="{{g.off}}" hint-placeholder-val="{{ true }}"><button class="seg" type="button" role="radio" aria-checked="false" onClick="{{g.pick}}" style="height: 40px; border: 0; border-radius: 999px; background: transparent; color: #9B9BA1; font-family: Inter, sans-serif; font-size: 14px; font-weight: 500; cursor: pointer">{{g.label}}</button></sc-if>
+</sc-for>
+</div>
+<div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<div style="margin-top: 4px">
+<label style="display: flex; align-items: flex-start; gap: 10px; font-size: 14px; line-height: 1.5; color: #F5F5F5; cursor: pointer">
+<input class="chk" type="checkbox">
+<span>I accept the <a href="#">Terms of Use</a> and <a href="#">Privacy Policy</a></span>
+</label>
+<div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #EF4444"></div>
+</div>
+
+<button class="btn-p" type="submit" style="margin-top: 12px; width: 100%; height: 48px; border: 0; border-radius: 999px; background: #FF6B2C; color: #0E0E10; font-family: Inter, sans-serif; font-size: 15px; font-weight: 600; cursor: pointer; box-shadow: 0 8px 24px rgba(255,107,44,0.25)">Create account</button>
+<p style="margin: 24px 0 0; text-align: center; font-size: 14px; color: #9B9BA1">Already have an account? <a href="Auth-Login.dc.html">Log in</a></p>
+
+</form>
+</section>
+</main>
+<footer style="padding: 28px 24px 32px; text-align: center; font-size: 14px; color: #9B9BA1">© 2026 <a href="#">FitSync</a>. All rights reserved.</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1220}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { show: false, gender: 'female' }; }
+  renderVals() {
+    const s = this.state.show;
+    const opts = [['male', 'Male'], ['female', 'Female'], ['none', 'Prefer not to say']];
+    return {
+      pwType: s ? 'text' : 'password',
+      shown: s,
+      hidden: !s,
+      eyeLabel: s ? 'Hide password' : 'Show password',
+      toggle: () => this.setState({ show: !s }),
+      genders: opts.map(([id, label]) => ({ label, on: this.state.gender === id, off: this.state.gender !== id, pick: () => this.setState({ gender: id }) })),
+      noSubmit: (e) => e.preventDefault()
+    };
+  }
+}
+</script>
+</body>
+</html>

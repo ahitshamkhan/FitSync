@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitSync — Settings role variants</title>
+<script src="../_runtime/react.js"></script>
+<script src="../_runtime/react-dom.js"></script>
+<script src="../_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0E0E10}
+a{color:#FF6B2C;text-decoration:none;font-weight:600}a:hover{color:#FF8A55;text-decoration:underline}
+*:focus-visible{outline:2px solid #FF6B2C;outline-offset:2px}
+.nav{color:#B4B4BA;transition:background-color .15s,color .15s}
+.nav:hover{background:#17171A;color:#F5F5F5;text-decoration:none}
+.nav-on:hover{text-decoration:none;color:#FF6B2C}
+.ibtn{transition:background-color .15s,border-color .15s}
+.ibtn:hover{background:#1F1F23 !important;border-color:#3A3A40 !important}
+.btn-p{transition:background-color .15s}
+.btn-p:hover{background:#FF8247 !important;color:#0E0E10 !important;text-decoration:none}
+.btn-o{transition:background-color .15s,border-color .15s}
+.btn-o:hover{background:#1F1F23 !important;border-color:#4A4A50 !important;color:#F5F5F5 !important;text-decoration:none}
+.btn-w{transition:background-color .15s}
+.btn-w:hover{background:rgba(31,181,163,0.2) !important}
+.row-h{transition:background-color .15s}
+.row-h:hover{background:#1F1F23 !important}
+.srch::placeholder{color:#8E8E95}
+.srch:focus{border-color:#FF6B2C !important;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.sk{background:linear-gradient(90deg,#1F1F23 0%,#2A2A2F 50%,#1F1F23 100%);background-size:200% 100%;animation:sk 1.4s ease-in-out infinite;border-radius:8px}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.tab{color:#9B9BA1;font-weight:600;text-decoration:none}
+.tab:hover{color:#F5F5F5;text-decoration:none}
+.tab-on:hover{text-decoration:none;color:#F5F5F5}
+.seg-b:hover{color:#F5F5F5 !important}
+.vbar:hover{filter:brightness(1.25)}
+
+.vt{transition:background-color .15s,color .15s}
+.vt:hover{background:#1F1F23 !important;color:#F5F5F5 !important}
+.f6{width:100%;height:48px;box-sizing:border-box;padding:0 14px;background:#1F1F23;border:1px solid #2A2A2F;border-radius:12px;color:#F5F5F5;font:400 15px Inter,sans-serif;outline:none;color-scheme:dark}
+.f6:focus{border-color:#FF6B2C;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.f6.bad{border-color:#EF4444}
+.f6.warn{border-color:#F5A524}
+.f6[readonly]{color:#9B9BA1;background:#17171A;cursor:not-allowed}
+.seg:hover{color:#F5F5F5 !important}
+.theme:hover{border-color:#4A4A50 !important}
+.spin{animation:spin 1s linear infinite;transform-origin:center}
+@keyframes spin{to{transform:rotate(360deg)}}
+</style>
+</helmet>
+<div style="width: 1440px; height: 720px; box-sizing: border-box; padding: 48px 40px; background: #0E0E10; color: #F5F5F5; font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; display: grid; grid-template-columns: 260px 260px minmax(0, 1fr); gap: 32px; align-items: start">
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Coach · tabs</p><nav role="tablist" aria-orientation="vertical" aria-label="Settings sections" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; width: 100%; padding: 10px; display: flex; flex-direction: column; gap: 2px; align-self: flex-start"><button type="button" role="tab" aria-selected="true" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: rgba(255,107,44,0.12); color: #FF6B2C; font: 600 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left; box-shadow: inset 3px 0 0 #FF6B2C"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg>Profile</button><button class="vt" type="button" role="tab" aria-selected="false" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: #B4B4BA; font: 500 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4M21 2l-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Password</button><button class="vt" type="button" role="tab" aria-selected="false" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: #B4B4BA; font: 500 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"></path></svg>Preferences</button></nav></div>
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Gym Staff / Owner · tabs</p><nav role="tablist" aria-orientation="vertical" aria-label="Settings sections" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; width: 100%; padding: 10px; display: flex; flex-direction: column; gap: 2px; align-self: flex-start"><button type="button" role="tab" aria-selected="true" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: rgba(255,107,44,0.12); color: #FF6B2C; font: 600 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left; box-shadow: inset 3px 0 0 #FF6B2C"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="5"></circle><path d="M20 21a8 8 0 0 0-16 0"></path></svg>Profile</button><button class="vt" type="button" role="tab" aria-selected="false" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: #B4B4BA; font: 500 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m15.5 7.5 2.3 2.3a1 1 0 0 0 1.4 0l2.1-2.1a1 1 0 0 0 0-1.4L19 4M21 2l-9.6 9.6"></path><circle cx="7.5" cy="15.5" r="5.5"></circle></svg>Password</button><button class="vt" type="button" role="tab" aria-selected="false" style="width: 100%; height: 44px; padding: 0 14px; border: 0; border-radius: 12px; background: transparent; color: #B4B4BA; font: 500 14px Inter, sans-serif; display: flex; align-items: center; gap: 12px; cursor: pointer; text-align: left"><svg aria-hidden="true" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4h-7M10 4H3M21 12h-9M8 12H3M21 20h-5M12 20H3M14 2v4M8 10v4M16 18v4"></path></svg>Preferences</button></nav><p style="margin: 14px 0 0; font-size: 13px; line-height: 1.5; color: #9B9BA1">No Daily targets and no Privacy &amp; data: those are for members only.</p></div>
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Coach · profile with read-only specialization</p><section aria-label="Coach profile" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0">
+<h2 style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">Profile</h2>
+<div style="margin-top: 18px; display: flex; align-items: center; gap: 16px"><img src="../assets/f283aadf4afc7f7237ad942d56d617b2.jpg" alt="Usman Ali" style="width: 72px; height: 72px; border-radius: 999px; object-fit: cover"><button class="btn-o" type="button" style="height: 40px; padding: 0 16px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #F5F5F5; font: 600 14px Inter, sans-serif; display: inline-flex; align-items: center; gap: 8px"><svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"></path><circle cx="12" cy="13" r="3"></circle></svg>Change photo</button></div>
+<div style="margin-top: 20px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 16px">
+<div><label for="c-name" style="display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px">Full name</label><input id="c-name" class="f6" type="text" value="Usman Ali"><div style="min-height: 20px"></div></div>
+<div><label for="c-email" style="display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px">Email</label><input id="c-email" class="f6" type="email" value="usman.ali@fitsync.pk" readonly=""><div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #9B9BA1">Contact the gym to change your email</div></div>
+<div style="grid-column: span 2"><label for="c-spec" style="display: block; font-size: 14px; font-weight: 600; margin-bottom: 8px">Specialization</label><div style="position: relative"><input id="c-spec" class="f6" type="text" value="Strength &amp; conditioning" readonly="" style="padding-right: 44px"><span aria-hidden="true" style="position: absolute; right: 14px; top: 15px; color: #8E8E95"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg></span></div><div style="min-height: 20px; margin-top: 6px; font-size: 13px; color: #9B9BA1">Set by the gym team</div></div>
+</div></section></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":720}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
