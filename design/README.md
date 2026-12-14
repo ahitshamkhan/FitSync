@@ -15,11 +15,23 @@ If you double-click a file it may show a blank page, because the browser blocks 
 ## How to read the file names
 `<Role>-<Screen>[-<State>].dc.html`. The file with no suffix is the normal "with data" view. `-Empty`, `-Loading`, `-States`,
 `-Errors` and similar files are other states of the **same page**. Build them as conditions inside one page, not as separate routes.
+The exception is section tabs drawn as links (Workouts, Progress, Coach, Community): each tab is its own route, sharing a
+`layout.tsx` for the page heading and tab bar. Tabs drawn as buttons (Settings, Exercise detail) stay inside one page.
 `<sc-if>`, `<sc-for>` and `{{value}}` are the tool's versions of a React condition, a `.map()` and a prop.
 
 ## Design tokens
-Background `#0E0E10`, sidebar `#0A0A0C`, hover surface `#1F1F23`, border `#2A2A2F`, text `#F5F5F5`, muted text `#B4B4BA`,
-accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), Roboto Condensed (headings).
+The code's source of truth is `fitsync-web/app/globals.css`. Values follow the design files (where this README used to
+differ, the files won). Dark is the default theme.
+
+- Surfaces: background `#0E0E10`, sidebar `#0A0A0C`, card gradient `#1A1A1E` → `#141417`, controls `#17171A`,
+  hover `#1F1F23` (second level `#26262B`), dialog backdrop `rgba(5,5,7,0.72)`.
+- Text: main `#F5F5F5`, card body `#C9C9CE`, muted `#9B9BA1`, placeholder/label `#8E8E95`, disabled `#5C5C63`,
+  inactive sidebar item `#B4B4BA`.
+- Brand: orange `#FF6B2C` (button hover `#FF8247`, link hover `#FF8A55`), teal `#1FB5A3`.
+- Status: warning `#F5A524`, error `#EF4444` (error text `#F87171`).
+- Lines: border `#2A2A2F`, strong `#3A3A40`, hover `#4A4A50`. Focus ring: orange.
+- Fonts: Inter (body), Roboto Condensed (headings and big numbers, uppercase).
+- Radius: 12px controls, 16px inner panels, 24px cards, pills fully rounded.
 
 ## `member/` (Member)
 
@@ -30,7 +42,7 @@ accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), 
 | `Auth-Login-States.dc.html` | Log in — States | `/login` |
 | `Auth-Register.dc.html` | Create account — Desktop | `/register` |
 | `Auth-Register-States.dc.html` | Create account — States | `/register` |
-| `Auth-Onboarding.dc.html` | Daily targets — Desktop | `/onboarding` |
+| `Auth-Onboarding.dc.html` | Daily targets — Desktop | `/onboarding` (folder `app/(auth)/onboarding`: auth layout, no sidebar; needs a logged-in member) |
 | `Auth-Onboarding-States.dc.html` | Daily targets — States | `/onboarding` |
 | `Member-Dashboard.dc.html` | Member dashboard — Normal | `/dashboard` |
 | `Member-Dashboard-Empty.dc.html` | Member dashboard — New member (empty) | `/dashboard` |
@@ -39,7 +51,7 @@ accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), 
 | `Member-Activity-Empty.dc.html` | Activity — New member (empty) | `/activity` |
 | `Member-Activity-Dialog.dc.html` | Log activity dialog — states | `/activity` |
 | `Member-Workouts.dc.html` | Workouts — My plan | `/workouts` |
-| `Member-Workouts-Programs.dc.html` | Workouts — Programs tab | `/workouts` |
+| `Member-Workouts-Programs.dc.html` | Workouts — Programs tab | `/workouts/programs` |
 | `Member-Workouts-Empty.dc.html` | Workouts — No plan yet | `/workouts` |
 | `Member-Workouts-States.dc.html` | Workouts — States | `/workouts` |
 | `Member-Exercises.dc.html` | Exercise library | `/exercises` |
@@ -50,24 +62,24 @@ accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), 
 | `Member-Progress.dc.html` | Progress — Overview (with data) | `/progress` |
 | `Member-Progress-Empty.dc.html` | Progress — Overview (starting, empty) | `/progress` |
 | `Member-Progress-Photos.dc.html` | Progress — Photos | `/progress/photos` |
-| `Member-Progress-Body.dc.html` | Progress — Body metrics (with data) | `/progress` |
-| `Member-Progress-Body-Waist.dc.html` | Progress — Body metrics, Waist selected | `/progress` |
-| `Member-Progress-Body-Empty.dc.html` | Progress — Body metrics (empty) | `/progress` |
-| `Member-Progress-Goals.dc.html` | Progress — Goals (with data) | `/progress` |
-| `Member-Progress-Goals-Achieved.dc.html` | Progress — Goals, goal achieved moment | `/progress` |
-| `Member-Progress-Goals-Empty.dc.html` | Progress — Goals (empty) | `/progress` |
+| `Member-Progress-Body.dc.html` | Progress — Body metrics (with data) | `/progress/body` |
+| `Member-Progress-Body-Waist.dc.html` | Progress — Body metrics, Waist selected | `/progress/body` |
+| `Member-Progress-Body-Empty.dc.html` | Progress — Body metrics (empty) | `/progress/body` |
+| `Member-Progress-Goals.dc.html` | Progress — Goals (with data) | `/progress/goals` |
+| `Member-Progress-Goals-Achieved.dc.html` | Progress — Goals, goal achieved moment | `/progress/goals` |
+| `Member-Progress-Goals-Empty.dc.html` | Progress — Goals (empty) | `/progress/goals` |
 | `Member-Community.dc.html` | Community — Challenges (with data) | `/community` |
 | `Member-Community-Empty.dc.html` | Community — Challenges (empty) | `/community` |
 | `Member-Community-Challenge.dc.html` | Community — Challenge leaderboard | `/community/challenges/[id]` |
-| `Member-Community-Variants.dc.html` | Community — Leaderboard variants | `/community` |
-| `Member-Community-Groups.dc.html` | Community — Groups (with data) | `/community` |
-| `Member-Community-Groups-Empty.dc.html` | Community — Groups (empty) | `/community` |
-| `Member-Coach.dc.html` | Coach — Check-in form (not sent) | `/coach` |
-| `Member-Coach-Submitted.dc.html` | Coach — Check-in awaiting reply | `/coach` |
-| `Member-Coach-Replied.dc.html` | Coach — Check-in replied | `/coach` |
-| `Member-Coach-NoCoach.dc.html` | Coach — No coach yet | `/coach` |
-| `Member-Coach-Messages.dc.html` | Coach — Messages | `/coach` |
-| `Member-Coach-Messages-States.dc.html` | Coach — Messages states | `/coach` |
+| `Member-Community-Variants.dc.html` | Community — Leaderboard variants | `/community/challenges/[id]` |
+| `Member-Community-Groups.dc.html` | Community — Groups (with data) | `/community/groups` |
+| `Member-Community-Groups-Empty.dc.html` | Community — Groups (empty) | `/community/groups` |
+| `Member-Coach.dc.html` | Coach — Check-in form (not sent) | `/my-coach` |
+| `Member-Coach-Submitted.dc.html` | Coach — Check-in awaiting reply | `/my-coach` |
+| `Member-Coach-Replied.dc.html` | Coach — Check-in replied | `/my-coach` |
+| `Member-Coach-NoCoach.dc.html` | Coach — No coach yet | `/my-coach` (and `/my-coach/messages`) |
+| `Member-Coach-Messages.dc.html` | Coach — Messages | `/my-coach/messages` |
+| `Member-Coach-Messages-States.dc.html` | Coach — Messages states | `/my-coach/messages` |
 | `Member-Assistant.dc.html` | AI assistant — New chat | `/assistant` |
 | `Member-Assistant-Chat.dc.html` | AI assistant — Conversation | `/assistant` |
 | `Member-Assistant-States.dc.html` | AI assistant — States | `/assistant` |
@@ -85,12 +97,12 @@ accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), 
 | `Member-Support.dc.html` | Feedback — List | `/support` |
 | `Member-Support-Empty.dc.html` | Feedback — List empty | `/support` |
 | `Member-Support-Loading.dc.html` | Feedback — List loading | `/support` |
-| `Member-Support-Complaint.dc.html` | Complaint — Machine picker | `/support/new` |
-| `Member-Support-Complaint-Errors.dc.html` | Complaint — Errors | `/support/new` |
-| `Member-Support-Complaint-Limit.dc.html` | Complaint — Daily limit | `/support/new` |
-| `Member-Support-Complaint-Success.dc.html` | Complaint — Thank you | `/support/new` |
-| `Member-Support-Feedback.dc.html` | Feedback form | `/support/new` |
-| `Member-Support-Feedback-Success.dc.html` | Feedback — Thank you | `/support/new` |
+| `Member-Support-Complaint.dc.html` | Complaint — Machine picker | `/support/new/complaint` |
+| `Member-Support-Complaint-Errors.dc.html` | Complaint — Errors | `/support/new/complaint` |
+| `Member-Support-Complaint-Limit.dc.html` | Complaint — Daily limit | `/support/new/complaint` |
+| `Member-Support-Complaint-Success.dc.html` | Complaint — Thank you | `/support/new/complaint` |
+| `Member-Support-Feedback.dc.html` | Feedback form | `/support/new/feedback` |
+| `Member-Support-Feedback-Success.dc.html` | Feedback — Thank you | `/support/new/feedback` |
 | `Member-Support-Detail.dc.html` | Ticket — Resolved | `/support/[id]` |
 | `Member-Support-Detail-Reopen.dc.html` | Ticket — Reopen dialog | `/support/[id]` |
 | `Member-Support-Detail-Progress.dc.html` | Ticket — In progress | `/support/[id]` |
