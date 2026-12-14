@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitSync — Membership states</title>
+<script src="../_runtime/react.js"></script>
+<script src="../_runtime/react-dom.js"></script>
+<script src="../_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0E0E10}
+a{color:#FF6B2C;text-decoration:none;font-weight:600}a:hover{color:#FF8A55;text-decoration:underline}
+*:focus-visible{outline:2px solid #FF6B2C;outline-offset:2px}
+.nav{color:#B4B4BA;transition:background-color .15s,color .15s}
+.nav:hover{background:#17171A;color:#F5F5F5;text-decoration:none}
+.nav-on:hover{text-decoration:none;color:#FF6B2C}
+.ibtn{transition:background-color .15s,border-color .15s}
+.ibtn:hover{background:#1F1F23 !important;border-color:#3A3A40 !important}
+.btn-p{transition:background-color .15s}
+.btn-p:hover{background:#FF8247 !important;color:#0E0E10 !important;text-decoration:none}
+.btn-o{transition:background-color .15s,border-color .15s}
+.btn-o:hover{background:#1F1F23 !important;border-color:#4A4A50 !important;color:#F5F5F5 !important;text-decoration:none}
+.btn-w{transition:background-color .15s}
+.btn-w:hover{background:rgba(31,181,163,0.2) !important}
+.row-h{transition:background-color .15s}
+.row-h:hover{background:#1F1F23 !important}
+.srch::placeholder{color:#8E8E95}
+.srch:focus{border-color:#FF6B2C !important;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.sk{background:linear-gradient(90deg,#1F1F23 0%,#2A2A2F 50%,#1F1F23 100%);background-size:200% 100%;animation:sk 1.4s ease-in-out infinite;border-radius:8px}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.tab{color:#9B9BA1;font-weight:600;text-decoration:none}
+.tab:hover{color:#F5F5F5;text-decoration:none}
+.tab-on:hover{text-decoration:none;color:#F5F5F5}
+.seg-b:hover{color:#F5F5F5 !important}
+.vbar:hover{filter:brightness(1.25)}
+.sk{background:linear-gradient(90deg,#1F1F23 0%,#2A2A2F 50%,#1F1F23 100%);background-size:200% 100%;animation:sk 1.4s ease-in-out infinite;border-radius:8px}@keyframes sk{to{background-position:-200% 0}}</style>
+</helmet>
+<div style="width: 1440px; height: 820px; box-sizing: border-box; padding: 48px 40px; background: #0E0E10; color: #F5F5F5; font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; display: grid; grid-template-columns: minmax(0, 1fr) 380px; gap: 40px; align-items: start">
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Membership page · loading</p><div aria-busy="true" aria-label="Loading membership" style="display: flex; flex-direction: column; gap: 24px">
+<div style="display: flex; gap: 24px"><div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; flex: 3"><div class="sk" style="width: 90px; height: 12px"></div><div class="sk" style="margin-top: 12px; width: 240px; height: 30px"></div><div class="sk" style="margin-top: 22px; height: 104px; border-radius: 16px"></div><div class="sk" style="margin-top: 24px; width: 210px; height: 44px; border-radius: 999px"></div></div>
+<div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; flex: 2"><div class="sk" style="width: 80px; height: 12px"></div><div class="sk" style="margin-top: 12px; width: 170px; height: 40px"></div><div class="sk" style="margin-top: 14px; width: 140px; height: 16px"></div><div class="sk" style="margin-top: 10px; width: 120px; height: 14px"></div></div></div>
+<div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0"><div class="sk" style="width: 200px; height: 20px"></div><div class="sk" style="margin-top: 14px; height: 40px"></div><div class="sk" style="margin-top: 14px; height: 40px"></div><div class="sk" style="margin-top: 14px; height: 40px"></div><div class="sk" style="margin-top: 14px; height: 40px"></div></div></div></div>
+<div style="display: flex; flex-direction: column; gap: 28px"><div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Dashboard card · paid</p><section aria-label="Membership" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; width: 100%"><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><h2 style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase">Membership</h2><span style="display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: rgba(31,181,163,0.12); color: #1FB5A3; font-size: 12px; font-weight: 600; white-space: nowrap"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 999px; background: currentColor"></span>December · Paid</span></div><p style="margin: 14px 0 0; font-size: 14px; color: #9B9BA1">Paid on 5 Dec · Rs 3,000</p></section></div><div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Dashboard card · overdue</p><section aria-label="Membership" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; border-color: #EF4444; width: 100%"><div style="display: flex; align-items: center; justify-content: space-between; gap: 10px"><h2 style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 20px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase">Membership</h2><span style="display: inline-flex; align-items: center; gap: 6px; height: 26px; padding: 0 10px; border-radius: 999px; background: rgba(239,68,68,0.14); color: #F87171; font-size: 12px; font-weight: 600; white-space: nowrap"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 999px; background: currentColor"></span>December · Overdue</span></div><p style="margin: 14px 0 0; font-size: 14px; color: #F87171">December fee overdue. Please pay at the front desk.</p><a href="#" style="margin-top: 16px; font-size: 14px; display: inline-flex; align-items: center; gap: 6px">View<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"></path></svg></a></section></div></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":820}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>FitSync — Exercise library states</title>
+<script src="../_runtime/react.js"></script>
+<script src="../_runtime/react-dom.js"></script>
+<script src="../_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto+Condensed:wght@600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap">
+<style>
+body{margin:0;background:#0E0E10}
+a{color:#FF6B2C;text-decoration:none;font-weight:600}a:hover{color:#FF8A55;text-decoration:underline}
+*:focus-visible{outline:2px solid #FF6B2C;outline-offset:2px}
+.nav{color:#B4B4BA;transition:background-color .15s,color .15s}
+.nav:hover{background:#17171A;color:#F5F5F5;text-decoration:none}
+.nav-on:hover{text-decoration:none;color:#FF6B2C}
+.ibtn{transition:background-color .15s,border-color .15s}
+.ibtn:hover{background:#1F1F23 !important;border-color:#3A3A40 !important}
+.btn-p{transition:background-color .15s}
+.btn-p:hover{background:#FF8247 !important;color:#0E0E10 !important;text-decoration:none}
+.btn-o{transition:background-color .15s,border-color .15s}
+.btn-o:hover{background:#1F1F23 !important;border-color:#4A4A50 !important;color:#F5F5F5 !important;text-decoration:none}
+.btn-w{transition:background-color .15s}
+.btn-w:hover{background:rgba(31,181,163,0.2) !important}
+.row-h{transition:background-color .15s}
+.row-h:hover{background:#1F1F23 !important}
+.srch::placeholder{color:#8E8E95}
+.srch:focus{border-color:#FF6B2C !important;box-shadow:0 0 0 3px rgba(255,107,44,0.25)}
+.sk{background:linear-gradient(90deg,#1F1F23 0%,#2A2A2F 50%,#1F1F23 100%);background-size:200% 100%;animation:sk 1.4s ease-in-out infinite;border-radius:8px}
+@keyframes sk{0%{background-position:200% 0}100%{background-position:-200% 0}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+.tab{color:#9B9BA1;font-weight:600;text-decoration:none}
+.tab:hover{color:#F5F5F5;text-decoration:none}
+.tab-on:hover{text-decoration:none;color:#F5F5F5}
+.seg-b:hover{color:#F5F5F5 !important}
+.vbar:hover{filter:brightness(1.25)}
+
+.ex-card{transition:border-color .15s,transform .15s}
+.ex-card:hover{border-color:#3A3A40 !important;transform:translateY(-2px)}
+.ex-card:hover .ex-go{background:#FF6B2C !important;color:#0E0E10 !important;border-color:#FF6B2C !important}
+.ex-link::after{content:"";position:absolute;inset:0;border-radius:24px}
+.ex-link:hover{text-decoration:none;color:#F5F5F5}
+.add-btn{transition:background-color .15s,transform .15s}
+.add-btn:hover{background:#FF6B2C !important;color:#0E0E10 !important;transform:scale(1.06)}
+.pg:hover{background:#1F1F23 !important}
+.chip-x:hover{background:rgba(255,107,44,0.25) !important}
+.tabb{transition:color .15s}
+.tabb:hover{color:#F5F5F5 !important}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1100px; box-sizing: border-box; padding: 48px 40px; background: #0E0E10; color: #F5F5F5; font-family: Inter, sans-serif; -webkit-font-smoothing: antialiased; display: flex; flex-direction: column; gap: 40px">
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Active filters</p><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px">
+<div style="position: relative; flex: 1 1 260px; max-width: 360px"><label for="ex-search" class="sr">Search exercises</label><span style="position: absolute; left: 16px; top: 13px; color: #9B9BA1"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span><input id="ex-search" class="srch" type="search" placeholder="Search exercises" style="width: 100%; height: 44px; box-sizing: border-box; padding: 0 16px 0 46px; background: #17171A; border: 1px solid #2A2A2F; border-radius: 999px; color: #F5F5F5; font: 400 14px Inter, sans-serif; outline: none"></div>
+<button class="btn-o" type="button" aria-haspopup="listbox" style="height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #2A2A2F; background: #17171A; color: #F5F5F5; font: 500 14px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap"><span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><circle cx="12" cy="12" r="6"></circle><circle cx="12" cy="12" r="2"></circle></svg></span>All muscles<span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></span></button><button class="btn-o" type="button" aria-haspopup="listbox" style="height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #2A2A2F; background: #17171A; color: #F5F5F5; font: 500 14px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap"><span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8v8M18 8v8M3 10v4M21 10v4M6 12h12"></path></svg></span>All equipment<span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></span></button><button class="btn-o" type="button" aria-haspopup="listbox" style="height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid #2A2A2F; background: #17171A; color: #F5F5F5; font: 500 14px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; white-space: nowrap"><span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 20v-4M12 20v-9M19 20V6"></path></svg></span>All difficulty<span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></span></button>
+<span style="margin-left: auto; font-size: 14px; color: #9B9BA1">3 exercises found</span>
+</div><div style="margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px"><button class="chip-x" type="button" aria-label="Remove filter Chest" style="height: 32px; padding: 0 8px 0 14px; border-radius: 999px; border: 1px solid rgba(255,107,44,0.45); background: rgba(255,107,44,0.14); color: #FF8A55; font: 600 13px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 6px">Chest<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button><button class="chip-x" type="button" aria-label="Remove filter Barbell" style="height: 32px; padding: 0 8px 0 14px; border-radius: 999px; border: 1px solid rgba(255,107,44,0.45); background: rgba(255,107,44,0.14); color: #FF8A55; font: 600 13px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 6px">Barbell<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button><button class="chip-x" type="button" aria-label="Remove filter Intermediate" style="height: 32px; padding: 0 8px 0 14px; border-radius: 999px; border: 1px solid rgba(255,107,44,0.45); background: rgba(255,107,44,0.14); color: #FF8A55; font: 600 13px Inter, sans-serif; cursor: pointer; display: inline-flex; align-items: center; gap: 6px">Intermediate<svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18M6 6l12 12"></path></svg></button><button class="btn-t" type="button" style="height: 32px; padding: 0 10px; border: 0; border-radius: 999px; background: transparent; color: #F5F5F5; font: 600 13px Inter, sans-serif; cursor: pointer; text-decoration: underline; text-underline-offset: 3px">Clear filters</button></div></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px">
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Loading</p><div aria-busy="true" aria-label="Loading exercises" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px"><div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; padding: 0; overflow: hidden" aria-hidden="true"><span class="sk" style="display: block; height: 176px; border-radius: 0"></span><div style="padding: 16px 18px 18px"><span class="sk" style="display: block; height: 18px; width: 70%"></span><span class="sk" style="display: block; height: 12px; width: 55%; margin-top: 10px"></span><span class="sk" style="display: block; height: 12px; width: 40%; margin-top: 22px"></span></div></div><div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; padding: 0; overflow: hidden" aria-hidden="true"><span class="sk" style="display: block; height: 176px; border-radius: 0"></span><div style="padding: 16px 18px 18px"><span class="sk" style="display: block; height: 18px; width: 70%"></span><span class="sk" style="display: block; height: 12px; width: 55%; margin-top: 10px"></span><span class="sk" style="display: block; height: 12px; width: 40%; margin-top: 22px"></span></div></div><div style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; padding: 0; overflow: hidden" aria-hidden="true"><span class="sk" style="display: block; height: 176px; border-radius: 0"></span><div style="padding: 16px 18px 18px"><span class="sk" style="display: block; height: 18px; width: 70%"></span><span class="sk" style="display: block; height: 12px; width: 55%; margin-top: 10px"></span><span class="sk" style="display: block; height: 12px; width: 40%; margin-top: 22px"></span></div></div></div></div>
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">No results</p><div style="display: flex"><section style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; flex: 1 1 100%; ">
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center; padding: 48px 24px">
+<span aria-hidden="true" style="width: 64px; height: 64px; border-radius: 999px; background: #1F1F23; border: 1px solid #2A2A2F; color: #9B9BA1; display: flex; align-items: center; justify-content: center"><svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13.5 8.5-5 5M8.5 8.5l5 5"></path><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg></span>
+<h2 style="margin: 18px 0 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 26px; text-transform: uppercase">No exercises found</h2>
+<p style="margin: 8px 0 0; font-size: 14px; color: #9B9BA1">Try another search or remove a filter.</p>
+<button class="btn-o" type="button" style="margin-top: 18px; height: 44px; padding: 0 20px; border-radius: 999px; border: 1px solid #3A3A40; background: transparent; color: #F5F5F5; font: 600 14px Inter, sans-serif; cursor: pointer">Clear filters</button>
+</div>
+</section></div></div>
+</div>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; align-items: start">
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Toast · after +</p><div role="status" style="display: inline-flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: #1F1F23; border: 1px solid #2A2A2F; box-shadow: 0 20px 50px rgba(0,0,0,0.5); font-size: 14px; font-weight: 600"><span style="color: #1FB5A3; display: flex"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></span>Added to today's workout</div></div>
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Toast · already added</p><div role="status" style="display: inline-flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 14px; background: #1F1F23; border: 1px solid #2A2A2F; box-shadow: 0 20px 50px rgba(0,0,0,0.5); font-size: 14px; font-weight: 600"><span style="color: #F5A524; display: flex"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4M12 8h.01"></path></svg></span>Already in today's workout</div></div>
+<div><p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: #9B9BA1">Recently viewed · empty</p><div style="display: flex"><section aria-label="Recently viewed" style="position: relative; border-radius: 24px; padding: 24px; box-sizing: border-box; background: linear-gradient(180deg, #1A1A1E 0%, #141417 100%); border: 1px solid #2A2A2F; box-shadow: inset 0 1px 0 rgba(255,255,255,0.05), 0 10px 30px rgba(0,0,0,0.25); min-width: 0; flex: 0 0 auto; padding: 20px">
+<div style="display: flex; align-items: center; justify-content: space-between"><h2 style="margin: 0; font-family: 'Roboto Condensed', sans-serif; font-weight: 700; font-size: 18px; line-height: 1.1; letter-spacing: 0.02em; text-transform: uppercase">Recently viewed</h2></div><div style="margin-top: 14px; display: flex; align-items: center; gap: 12px; padding: 14px; border-radius: 12px; background: #121214"><span style="color: #9B9BA1; display: flex"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2.06 12.35a1 1 0 0 1 0-.7 10.75 10.75 0 0 1 19.88 0 1 1 0 0 1 0 .7 10.75 10.75 0 0 1-19.88 0"></path><circle cx="12" cy="12" r="3"></circle></svg></span><span style="font-size: 13px; color: #9B9BA1">Exercises you open will show here.</span></div><p style="margin: 12px 0 0; font-size: 12px; color: #8E8E95">Saved on this device only.</p>
+</section></div></div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1100}}'>
+class Component extends DCLogic {
+  renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
