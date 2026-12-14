@@ -4,8 +4,8 @@ Each `.dc.html` file is one screen exported from the design tool: plain HTML wit
 and rebuild each one as a Next.js page (App Router, TypeScript, Tailwind). Don't paste the HTML in.
 
 - `member/`: Member screens, plus the landing page and Login/Register/Onboarding. Huzaifa converts these first.
-- `staff/`: Gym Staff screens designed so far. Ahtisham is designing the rest.
-- `owner/`: only the Owner sidebar so far. Ahtisham is designing the Owner screens.
+- `staff/`: all Gym Staff screens (Dashboard, Members, plus the `Staff2-` screens: Coaches, Payments, Complaints, Equipment, Content, Community).
+- `owner/`: Owner screens (Finance, Employees, Salaries, Fee plans) and the Owner sidebar.
 - `_runtime/` and `assets/`: only for viewing the files (React, the tool's helper and images). They are not part of the app.
 
 ## How to view a screen
@@ -112,16 +112,91 @@ accent orange `#FF6B2C` (hover `#FF8A55`), teal `#1FB5A3`. Fonts: Inter (body), 
 | `Staff-Members-Empty.dc.html` | Members — No results | `/staff/members` |
 | `Staff-Members-Loading.dc.html` | Members — Loading | `/staff/members` |
 
+## `staff/` (Gym Staff, part 2)
+
+| File | What it shows | Route |
+|---|---|---|
+| `Staff2-Coaches.dc.html` | Coaches | `/staff/coaches` |
+| `Staff2-Coaches-Staff.dc.html` | Gym Staff tab | `/staff/coaches` |
+| `Staff2-Coaches-Drawer.dc.html` | Coach drawer | `/staff/coaches` |
+| `Staff2-Coaches-Add.dc.html` | Add staff account · email error | `/staff/coaches` |
+| `Staff2-Coaches-Assign.dc.html` | Assign members | `/staff/coaches` |
+| `Staff2-Coaches-Remove.dc.html` | Remove client | `/staff/coaches` |
+| `Staff2-Coaches-Blocked.dc.html` | Deactivate blocked | `/staff/coaches` |
+| `Staff2-Coaches-Empty.dc.html` | No coaches | `/staff/coaches` |
+| `Staff2-Coaches-Loading.dc.html` | Loading | `/staff/coaches` |
+| `Staff2-Payments.dc.html` | Payments · December | `/staff/payments` |
+| `Staff2-Payments-Record.dc.html` | Record payment | `/staff/payments` |
+| `Staff2-Payments-Record-Error.dc.html` | Record · already paid | `/staff/payments` |
+| `Staff2-Payments-Edit.dc.html` | Edit payment · reason error | `/staff/payments` |
+| `Staff2-Payments-Void.dc.html` | Void payment | `/staff/payments` |
+| `Staff2-Payments-History.dc.html` | Payment history drawer | `/staff/payments/members/[id]` |
+| `Staff2-Payments-ChangePlan.dc.html` | Change plan | `/staff/payments` |
+| `Staff2-Payments-January.dc.html` | January · fees due | `/staff/payments` |
+| `Staff2-Payments-Empty.dc.html` | Filter · no due members | `/staff/payments` |
+| `Staff2-Payments-Loading.dc.html` | Loading | `/staff/payments` |
+| `Staff2-Tickets.dc.html` | Complaints | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Tickets-Open.dc.html` | Drawer · Open | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Tickets-Progress.dc.html` | Drawer · In progress, reply error | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Tickets-Resolved.dc.html` | Drawer · Resolved | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Tickets-Empty.dc.html` | No matches | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Tickets-Loading.dc.html` | Loading | `/staff/tickets (+ /staff/tickets/[id])` |
+| `Staff2-Equipment.dc.html` | Equipment | `/staff/equipment` |
+| `Staff2-Equipment-Add.dc.html` | Add equipment · name error | `/staff/equipment` |
+| `Staff2-Equipment-Archive.dc.html` | Archive confirm | `/staff/equipment` |
+| `Staff2-Equipment-Archived.dc.html` | Cardio + archived | `/staff/equipment` |
+| `Staff2-Equipment-Empty.dc.html` | No equipment | `/staff/equipment` |
+| `Staff2-Equipment-Loading.dc.html` | Loading | `/staff/equipment` |
+| `Staff2-Content-Exercises.dc.html` | Exercises | `/staff/content/exercises` |
+| `Staff2-Content-Exercise-Form.dc.html` | Add exercise | `/staff/content/exercises` |
+| `Staff2-Content-Exercise-Form-Error.dc.html` | Add exercise · duplicate name | `/staff/content/exercises` |
+| `Staff2-Content-Exercises-Archive.dc.html` | Archive confirm | `/staff/content/exercises` |
+| `Staff2-Content-Exercises-Empty.dc.html` | No results | `/staff/content/exercises` |
+| `Staff2-Content-Exercises-Loading.dc.html` | Loading | `/staff/content/exercises` |
+| `Staff2-Content-Workouts.dc.html` | Workouts | `/staff/content/workouts` |
+| `Staff2-Content-Workout-Form.dc.html` | Add workout | `/staff/content/workouts` |
+| `Staff2-Content-Workout-Form-Error.dc.html` | Add workout · no exercises | `/staff/content/workouts` |
+| `Staff2-Content-Programs.dc.html` | Programs | `/staff/content/programs` |
+| `Staff2-Content-Program-Form.dc.html` | Add program · week grid | `/staff/content/programs` |
+| `Staff2-Content-Dishes.dc.html` | Dishes | `/staff/content/dishes` |
+| `Staff2-Content-Dish-Form.dc.html` | Add dish · macro warning | `/staff/content/dishes` |
+| `Staff2-Community.dc.html` | Challenges | `/staff/community` |
+| `Staff2-Community-Add.dc.html` | Add challenge · date error | `/staff/community` |
+| `Staff2-Community-Groups.dc.html` | Groups | `/staff/community` |
+| `Staff2-Community-Delete.dc.html` | Delete group | `/staff/community` |
+| `Staff2-Community-Empty.dc.html` | No groups | `/staff/community` |
+| `Staff2-Community-Loading.dc.html` | Loading | `/staff/community` |
+
 ## `owner/` (Owner)
 
 | File | What it shows | Route |
 |---|---|---|
-| `Owner-Sidebar.dc.html` | Staff and Owner sidebars (a copy of `staff/Staff-Sidebars.dc.html`) | Owner layout |
+| `Owner-Finance.dc.html` | Finance · December (so far) | `/owner/finance` |
+| `Owner-Finance-November.dc.html` | Past month · November | `/owner/finance` |
+| `Owner-Finance-Negative.dc.html` | Negative net · February | `/owner/finance` |
+| `Owner-Finance-Empty.dc.html` | New gym · no payments | `/owner/finance` |
+| `Owner-Employees.dc.html` | Employees | `/owner/employees` |
+| `Owner-Employees-Coaches.dc.html` | Coaches + inactive | `/owner/employees` |
+| `Owner-Employees-Add.dc.html` | Add employee · errors | `/owner/employees` |
+| `Owner-Employees-Edit.dc.html` | Edit employee | `/owner/employees` |
+| `Owner-Employees-Deactivate.dc.html` | Deactivate | `/owner/employees` |
+| `Owner-Employees-Empty.dc.html` | No employees | `/owner/employees` |
+| `Owner-Employees-Loading.dc.html` | Loading | `/owner/employees` |
+| `Owner-Salaries.dc.html` | Salaries · December | `/owner/salaries` |
+| `Owner-Salaries-Mark.dc.html` | Mark paid · Usman Ali | `/owner/salaries` |
+| `Owner-Salaries-PayAll.dc.html` | Pay all unpaid | `/owner/salaries` |
+| `Owner-Salaries-Undo.dc.html` | Undo · reason error | `/owner/salaries` |
+| `Owner-Salaries-November.dc.html` | November · all paid | `/owner/salaries` |
+| `Owner-Salaries-Loading.dc.html` | Loading | `/owner/salaries` |
+| `Owner-FeePlans.dc.html` | Fee plans | `/owner/fee-plans` |
+| `Owner-FeePlans-Add.dc.html` | Add plan · errors | `/owner/fee-plans` |
+| `Owner-FeePlans-Edit.dc.html` | Edit plan | `/owner/fee-plans` |
+| `Owner-FeePlans-Archive.dc.html` | Archive confirm | `/owner/fee-plans` |
+| `Owner-FeePlans-Empty.dc.html` | No plans | `/owner/fee-plans` |
 
-Still to design: `/owner/finance`, `/owner/employees`, `/owner/salaries`, `/owner/fee-plans`.
+The Owner also uses every Gym Staff screen (SDS: the Owner role has all Gym Staff permissions). The Owner sidebar is in `owner/Owner-Sidebar.dc.html`.
 
 ## Not designed yet (from the SDS screen list)
 - Member: Nutrition / Meal planner, Live workout session.
 - Auth: Forgot password, Reset password.
-- Gym Staff: Coaches, Content, Community, Payments, Tickets, Equipment.
-
+- Coach role screens (`/coach/dashboard`, `/coach/clients`, ...).
