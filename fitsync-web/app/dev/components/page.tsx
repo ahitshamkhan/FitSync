@@ -33,6 +33,8 @@ import { IconButton } from "@/components/ui/icon-button"
 import { Input, Textarea } from "@/components/ui/input"
 import { Skeleton } from "@/components/ui/skeleton"
 
+import { BarChart, LineChart, ProgressRing, Sparkline } from "@/components/charts"
+
 import { InteractiveDemo } from "./interactive-demo"
 
 export const metadata: Metadata = { title: "Components (dev)" }
@@ -395,6 +397,83 @@ export default function ComponentsPage() {
               description="Set a goal to start tracking it."
               action={<Button variant="outline" size="sm">New goal</Button>}
             />
+          </Card>
+        </div>
+      </Section>
+      <Section title="Charts">
+        <div className="grid gap-4 lg:grid-cols-2">
+          <Card>
+            <CardTitle>Steps trend</CardTitle>
+            <LineChart
+              title="Steps this week compared with last week; goal 10,000"
+              seriesLabel="This week"
+              compare={{ label: "Last week", values: [7200, 8100, 6900, 9400, 8800, 10100, 7600] }}
+              reference={{ value: 10000, label: "Goal 10,000" }}
+              yTicks={[0, 4000, 8000, 12000].map((v) => ({ value: v, label: `${v / 1000}k` }))}
+              highlightIndex={6}
+              points={[
+                { label: "Tue 8", value: 10240, tooltip: "Tue 8 Dec · 10,240 steps" },
+                { label: "Wed 9", value: 8420, tooltip: "Wed 9 Dec · 8,420 steps" },
+                { label: "Thu 10", value: null, tooltip: "Thu 10 Dec · not logged" },
+                { label: "Fri 11", value: 9100, tooltip: "Fri 11 Dec · 9,100 steps" },
+                { label: "Sat 12", value: 11800, tooltip: "Sat 12 Dec · 11,800 steps" },
+                { label: "Sun 13", value: 7300, tooltip: "Sun 13 Dec · 7,300 steps" },
+                { label: "Today", value: 6840, tooltip: "Mon 14 Dec · 6,840 steps" },
+              ]}
+            />
+          </Card>
+          <Card>
+            <CardTitle>Hours slept</CardTitle>
+            <BarChart
+              title="Hours slept on each of the last 7 nights; recommended range 7 to 9 hours"
+              yTicks={[0, 3, 6, 9].map((v) => ({ value: v, label: `${v}h` }))}
+              yMax={9.8}
+              band={{ from: 7, to: 9, label: "Recommended 7–9 h" }}
+              valueLabels
+              bars={[
+                { label: "Mon 7", value: 7.08, valueLabel: "7h 05m", tooltip: "Mon 7 Dec · 7h 05m" },
+                { label: "Tue 8", value: 6.5, valueLabel: "6h 30m · short", tone: "warning", tooltip: "Tue 8 Dec · 6h 30m" },
+                { label: "Wed 9", value: 7.58, valueLabel: "7h 35m", tooltip: "Wed 9 Dec · 7h 35m" },
+                { label: "Thu 10", value: null, tooltip: "Thu 10 Dec · not logged" },
+                { label: "Fri 11", value: 8, valueLabel: "8h 00m", tooltip: "Fri 11 Dec · 8h 00m" },
+                { label: "Sat 12", value: 8.4, valueLabel: "8h 25m", tooltip: "Sat 12 Dec · 8h 25m" },
+                { label: "Sun 13", value: 7.2, valueLabel: "7h 10m", tooltip: "Sun 13 Dec · 7h 10m" },
+              ]}
+            />
+          </Card>
+          <Card>
+            <CardTitle>Weight</CardTitle>
+            <LineChart
+              title="Weight from 15 Sep to 14 Dec, goal 75 kg"
+              seriesLabel="Weight"
+              width={700}
+              height={290}
+              yMin={74}
+              yMax={82.5}
+              valueLabels
+              emphasizeLast
+              showLegend={false}
+              reference={{ value: 75, label: "Goal 75 kg" }}
+              yTicks={[75, 78, 81].map((v) => ({ value: v, label: String(v) }))}
+              points={[
+                ["15 Sep", 81.4], ["1 Oct", 80.9], ["15 Oct", 80.1], ["1 Nov", 79.6],
+                ["15 Nov", 79.2], ["1 Dec", 78.8], ["14 Dec", 78.4],
+              ].map(([label, v]) => ({ label: String(label), value: Number(v), valueLabel: Number(v).toFixed(1), tooltip: `${label} · ${Number(v).toFixed(1)} kg` }))}
+            />
+          </Card>
+          <Card className="items-center">
+            <CardTitle className="self-start">Rings + sparklines</CardTitle>
+            <ProgressRing
+              label="Steps 68% of goal; water 50% of goal"
+              rings={[{ value: 6840, max: 10000 }, { value: 4, max: 8, tone: "teal" }]}
+            >
+              <span className="font-heading text-[26px] leading-none font-bold">68%</span>
+              <span className="text-[11px] text-muted-foreground">of step goal</span>
+            </ProgressRing>
+            <div className="flex items-end gap-8">
+              <Sparkline label="Steps over the last 7 days" values={[10240, 8420, null, 9100, 11800, 7300, 6840]} />
+              <Sparkline variant="line" label="Weight trend" values={[81.4, 80.9, 80.1, 79.6, 79.2, 78.8, 78.4]} />
+            </div>
           </Card>
         </div>
       </Section>

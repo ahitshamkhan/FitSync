@@ -67,6 +67,7 @@
   --chart-3: #f5a524;
   --chart-4: #c9c9ce;
   --chart-5: #5c5c63;
+  --chart-grid: #222226; /* hairline gridlines inside charts */
 
   /* Sidebar */
   --sidebar: #0a0a0c;
@@ -123,6 +124,7 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-chart-grid: var(--chart-grid);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
