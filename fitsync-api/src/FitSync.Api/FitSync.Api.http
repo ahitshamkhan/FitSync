@@ -1,0 +1,11 @@
+@FitSync.Api_HostAddress = http://localhost:5281
+
+GET {{FitSync.Api_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{FitSync.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
