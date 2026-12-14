@@ -1,26 +1,197 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/*
+ * FitSync design tokens.
+ * Values come from the design files in design/member/ (the most-used value wins
+ * where the files and design/README.md disagree).
+ *
+ * Dark is the default theme: the values live on :root and <html> carries the
+ * `dark` class so shadcn's `dark:` variants apply. A light theme, once designed,
+ * goes in a `.light { ... }` block that overrides these same variables.
+ */
+
+@custom-variant dark (&:is(.dark *));
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  color-scheme: dark;
+
+  /* Surfaces */
+  --background: #0e0e10; /* page */
+  --card: #1a1a1e; /* card gradient start (solid fallback) */
+  --card-end: #141417; /* card gradient end */
+  --popover: #17171a; /* menus, popovers */
+  --secondary: #17171a; /* inputs, icon buttons, top bar controls */
+  --muted: #1f1f23; /* quiet fills, skeleton base */
+  --accent: #1f1f23; /* hover surface (shadcn meaning, NOT the brand colour) */
+  --accent-strong: #26262b; /* second hover level */
+  --overlay: rgb(5 5 7 / 0.72); /* dialog backdrop */
+
+  /* Text */
+  --foreground: #f5f5f5;
+  --card-foreground: #f5f5f5;
+  --popover-foreground: #f5f5f5;
+  --secondary-foreground: #f5f5f5;
+  --accent-foreground: #f5f5f5;
+  --soft-foreground: #c9c9ce; /* body copy inside cards */
+  --muted-foreground: #9b9ba1; /* subtitles, labels */
+  --subtle-foreground: #8e8e95; /* placeholders, sidebar group labels */
+  --disabled-foreground: #5c5c63;
+
+  /* Brand */
+  --primary: #ff6b2c; /* orange */
+  --primary-hover: #ff8247; /* filled button hover */
+  --primary-foreground: #0e0e10; /* text on orange */
+  --link-hover: #ff8a55;
+  --teal: #1fb5a3; /* second brand colour: water, positive states */
+
+  /* Status */
+  --warning: #f5a524;
+  --destructive: #ef4444;
+  --destructive-text: #f87171; /* error text on dark surfaces */
+
+  /* Lines */
+  --border: #2a2a2f;
+  --border-strong: #3a3a40;
+  --border-hover: #4a4a50;
+  --input: #2a2a2f;
+  --ring: #ff6b2c;
+
+  /* Charts */
+  --chart-1: #ff6b2c;
+  --chart-2: #1fb5a3;
+  --chart-3: #f5a524;
+  --chart-4: #c9c9ce;
+  --chart-5: #5c5c63;
+
+  /* Sidebar */
+  --sidebar: #0a0a0c;
+  --sidebar-foreground: #b4b4ba; /* inactive nav item */
+  --sidebar-primary: #ff6b2c;
+  --sidebar-primary-foreground: #0e0e10;
+  --sidebar-accent: #17171a; /* nav item hover */
+  --sidebar-accent-foreground: #f5f5f5;
+  --sidebar-border: #2a2a2f;
+  --sidebar-ring: #ff6b2c;
+
+  /* Shape */
+  --radius: 12px; /* controls; shadcn reads this */
 }
 
 @theme inline {
+  /* Colours: every utility (bg-*, text-*, border-*) reads the variables above */
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-card: var(--card);
+  --color-card-end: var(--card-end);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-strong: var(--accent-strong);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-soft-foreground: var(--soft-foreground);
+  --color-subtle-foreground: var(--subtle-foreground);
+  --color-disabled-foreground: var(--disabled-foreground);
+  --color-link-hover: var(--link-hover);
+  --color-teal: var(--teal);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --color-destructive-text: var(--destructive-text);
+  --color-overlay: var(--overlay);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-border-hover: var(--border-hover);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Fonts: the variables are set on <html> by next/font in app/layout.tsx */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-roboto-condensed), var(--font-inter), sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@theme {
+  /* Radius: fixed values from the designs (not derived from --radius) */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px; /* logo tile */
+  --radius-xl: 12px; /* inputs, icon buttons */
+  --radius-2xl: 16px; /* inner panels */
+  --radius-3xl: 24px; /* cards */
+
+  /* Font sizes the default scale lacks (12, 14, 18, 20, 24 come from Tailwind) */
+  --text-label: 11px; /* uppercase section labels */
+  --text-label--line-height: 1.4;
+  --text-label--letter-spacing: 0.1em;
+  --text-label--font-weight: 600;
+  --text-meta: 13px;
+  --text-meta--line-height: 1.45;
+  --text-lead: 15px; /* page subtitles, tab labels */
+  --text-lead--line-height: 1.5;
+  --text-title: 40px; /* page h1 (Roboto Condensed, uppercase) */
+  --text-title--line-height: 1;
+
+  /* Shadows */
+  --shadow-card: inset 0 1px 0 rgb(255 255 255 / 0.05), 0 10px 30px rgb(0 0 0 / 0.25);
+  --shadow-glow: 0 8px 24px rgb(255 107 44 / 0.25); /* filled orange button */
+  --shadow-pop: 0 16px 40px rgb(0 0 0 / 0.5); /* menus, popovers, toasts */
+  --shadow-dialog: 0 30px 80px rgb(0 0 0 / 0.6);
+
+  /* Layout sizes, usable as w-sidebar, h-topbar, etc. */
+  --spacing-sidebar: 248px;
+  --spacing-sidebar-collapsed: 76px;
+  --spacing-topbar: 72px;
+
+  /* Skeleton shimmer (the design's `.sk` class) */
+  --animate-shimmer: shimmer 1.4s ease-in-out infinite;
+
+  @keyframes shimmer {
+    0% {
+      background-position: 200% 0;
+    }
+    100% {
+      background-position: -200% 0;
+    }
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply font-sans antialiased;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
 }
