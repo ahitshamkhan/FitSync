@@ -29,8 +29,8 @@ export const notifications: Notification[] = [
   },
   {
     id: "n2",
-    title: "December fee due",
-    body: "Rs 3,000 is due by 15 Dec. Pay at the front desk.",
+    title: "December fee received",
+    body: "Thank you. Your next fee is due on 1 Jan 2027.",
     createdAt: "2026-12-13T09:00:00Z",
     read: false,
     href: "/membership",
