@@ -1,4 +1,4 @@
-export { LineChart, type LineChartProps, type LinePoint } from "./line-chart"
+export { ChartLegend, LineChart, type LineChartProps, type LinePoint } from "./line-chart"
 export { BarChart, type BarChartProps, type BarDatum, type BarTone } from "./bar-chart"
 export { ProgressRing, type ProgressRingProps, type Ring, type RingTone } from "./progress-ring"
 export { Sparkline, type SparklineProps } from "./sparkline"

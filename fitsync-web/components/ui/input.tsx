@@ -80,7 +80,7 @@ function Input({
       className={cn(
         inputVariants({ variant }),
         startIcon && (variant === "pill" ? "pl-[46px]" : "pl-11"),
-        endSlot && "pr-[52px]",
+        endSlot && (typeof endSlot === "string" ? "pr-16" : "pr-[52px]"),
         className
       )}
       {...props}
@@ -103,7 +103,7 @@ function Input({
       )}
       {input}
       {endSlot && (
-        <span className="absolute inset-y-1 right-1 flex items-center pr-0.5 text-sm text-muted-foreground has-[button]:pr-0">
+        <span className={cn("absolute inset-y-1 right-1 flex items-center pr-0.5 text-sm text-muted-foreground has-[button]:pr-0", typeof endSlot === "string" && "pr-2.5")}>
           {endSlot}
         </span>
       )}

@@ -79,6 +79,9 @@ export function LineChart({
 
   const segments = toSegments(points.map((p) => p.value))
   const compareSegments = compare ? toSegments(compare.values) : []
+  // Dots on every point while there is room; long ranges only mark single-day segments.
+  const showDots = n <= 14
+  const lone = new Set(segments.filter((seg) => seg.length === 1).map((seg) => seg[0]))
   const gaps = toGaps(points.map((p) => p.value))
   const slot = n > 1 ? (plotRight - PAD.left) / (n - 1) : plotRight - PAD.left
 
@@ -97,24 +100,7 @@ export function LineChart({
   return (
     <figure className={cn("flex flex-col gap-3", className)}>
       {showLegend && (
-        <ul className="flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-muted-foreground" aria-hidden="true">
-          <li className="flex items-center gap-2">
-            <span className="h-[3px] w-3.5 rounded-full bg-primary" />
-            {seriesLabel}
-          </li>
-          {compare && (
-            <li className="flex items-center gap-2">
-              <span className="h-0.5 w-3.5 rounded-full bg-disabled-foreground" />
-              {compare.label}
-            </li>
-          )}
-          {reference && (
-            <li className="flex items-center gap-2">
-              <span className="w-3.5 border-t-2 border-dashed border-teal" />
-              {reference.label}
-            </li>
-          )}
-        </ul>
+        <ChartLegend seriesLabel={seriesLabel} compareLabel={compare?.label} referenceLabel={reference?.label} />
       )}
 
       <svg
@@ -150,9 +136,11 @@ export function LineChart({
           return (
             <g key={g.from} aria-hidden="true">
               <line x1={gx} x2={gx} y1={PAD.top} y2={baseline} strokeDasharray="4 4" className="stroke-border" />
-              <text x={gx} y={PAD.top - 8} textAnchor="middle" fontSize={11} className="fill-subtle-foreground">
-                {gapLabel}
-              </text>
+              {showDots && (
+                <text x={gx} y={baseline - 12} textAnchor="middle" fontSize={11} className="fill-subtle-foreground">
+                  {gapLabel}
+                </text>
+              )}
             </g>
           )
         })}
@@ -213,11 +201,11 @@ export function LineChart({
         {points.map((p, i) => {
           const last = emphasizeLast && i === n - 1
           const isActive = active === i
-          const showX = i % labelEvery === 0 || i === n - 1 || i === highlightIndex
+          const showX = (n - 1 - i) % labelEvery === 0
           const highlighted = i === highlightIndex || last
           return (
             <g key={i} aria-hidden="true">
-              {p.value !== null && (valueLabels || isActive || last) && (
+              {p.value !== null && (showDots || isActive || last || lone.has(i)) && (
                 <circle
                   cx={x(i)}
                   cy={y(p.value)}
@@ -290,7 +278,9 @@ export function LineChart({
         ))}
       </svg>
 
-      <table className="sr-only">
+      {/* The wrapper is hidden, not the table: a table ignores the 1px sr-only width. */}
+      <div className="sr-only">
+      <table>
         <caption>{title}</caption>
         <thead>
           <tr>
@@ -309,8 +299,41 @@ export function LineChart({
           ))}
         </tbody>
       </table>
+      </div>
       {reference && <p className="sr-only">{reference.label}</p>}
     </figure>
+  )
+}
+
+/** Line keys for a LineChart; pages can place it in the card header instead. */
+export function ChartLegend({
+  seriesLabel,
+  compareLabel,
+  referenceLabel,
+}: {
+  seriesLabel: string
+  compareLabel?: string
+  referenceLabel?: string
+}) {
+  return (
+    <ul className="flex flex-wrap items-center gap-x-4 gap-y-2 text-meta text-soft-foreground">
+      <li className="flex items-center gap-2">
+        <span aria-hidden="true" className="h-[3px] w-3.5 rounded-full bg-primary" />
+        {seriesLabel}
+      </li>
+      {compareLabel && (
+        <li className="flex items-center gap-2">
+          <span aria-hidden="true" className="h-0.5 w-3.5 rounded-full bg-disabled-foreground" />
+          {compareLabel}
+        </li>
+      )}
+      {referenceLabel && (
+        <li className="flex items-center gap-2">
+          <span aria-hidden="true" className="w-3.5 border-t-2 border-dashed border-teal" />
+          {referenceLabel}
+        </li>
+      )}
+    </ul>
   )
 }
 

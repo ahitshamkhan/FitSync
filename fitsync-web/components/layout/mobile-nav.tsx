@@ -17,7 +17,7 @@ type MobileNavProps = {
 
 /** The sidebar as a left drawer on small screens (Radix Dialog: focus trap, Escape, scroll lock). */
 export function MobileNav({ nav, open, onOpenChange, onNavigate }: MobileNavProps) {
-  useCloseOnHide(onOpenChange)
+  useCloseOnHide(onOpenChange, false)
 
   return (
     <DialogPrimitive.Root open={open} onOpenChange={onOpenChange}>

@@ -18,6 +18,8 @@ export type BarDatum = {
   tone?: BarTone
   /** Hide this bar's x label (long ranges show a few labels only). */
   hideLabel?: boolean
+  /** Bold x label (last night, today). */
+  highlight?: boolean
 }
 
 export interface BarChartProps {
@@ -165,7 +167,7 @@ export function BarChart({
                 </text>
               )}
               {!b.hideLabel && (
-                <text x={cx(i)} y={baseline + 22} textAnchor="middle" fontSize={11} className="fill-muted-foreground">
+                <text x={cx(i)} y={baseline + 22} textAnchor="middle" fontSize={11} fontWeight={b.highlight ? 600 : 400} className={b.highlight ? "fill-foreground" : "fill-muted-foreground"}>
                   {b.label}
                 </text>
               )}
@@ -197,7 +199,9 @@ export function BarChart({
         ))}
       </svg>
 
-      <table className="sr-only">
+      {/* The wrapper is hidden, not the table: a table ignores the 1px sr-only width. */}
+      <div className="sr-only">
+      <table>
         <caption>{title}</caption>
         <tbody>
           {bars.map((b, i) => (
@@ -208,6 +212,7 @@ export function BarChart({
           ))}
         </tbody>
       </table>
+      </div>
     </figure>
   )
 }
