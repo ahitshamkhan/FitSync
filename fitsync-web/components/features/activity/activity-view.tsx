@@ -329,7 +329,7 @@ function RecentDays({
           <CardTitle>Recent days</CardTitle>
           <span className="text-meta text-muted-foreground">Last 7 days</span>
         </CardHeader>
-        <div className="-mx-2 mt-3 overflow-x-auto px-2">
+        <div className="relative -mx-2 mt-3 overflow-x-auto px-2">
           <table className="w-full min-w-[520px] text-left text-sm">
             <caption className="sr-only">Activity for the last 7 days</caption>
             <thead className="text-xs text-muted-foreground">

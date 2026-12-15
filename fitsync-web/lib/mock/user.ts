@@ -21,7 +21,7 @@ export const dailyTargets: DailyTargets = {
 export const notifications: Notification[] = [
   {
     id: "n1",
-    title: "Coach Bilal replied",
+    title: "Coach Usman replied",
     body: "Your week 49 check-in has a reply.",
     createdAt: "2026-12-14T08:30:00Z",
     read: false,

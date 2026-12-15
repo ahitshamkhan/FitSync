@@ -91,12 +91,15 @@ type StatusPillProps = Omit<BadgeProps, "variant" | "children"> & {
   status: Status
   /** Override the default text, e.g. "December · Overdue". */
   children?: React.ReactNode
+  /** Small dot before the text. */
+  dot?: boolean
 }
 
-function StatusPill({ status, children, ...props }: StatusPillProps) {
+function StatusPill({ status, children, dot = false, ...props }: StatusPillProps) {
   const s = STATUS[status]
   return (
     <Badge variant={s.variant} {...props}>
+      {dot && <span aria-hidden="true" className="size-1.5 rounded-full bg-current" />}
       {children ?? s.label}
     </Badge>
   )

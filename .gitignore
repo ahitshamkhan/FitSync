@@ -27,3 +27,5 @@ Thumbs.db
 
 
 docs/
+# TypeScript incremental build info
+*.tsbuildinfo
