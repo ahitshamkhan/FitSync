@@ -57,7 +57,7 @@ export function AuthFrame({ image, imageClassName, slide = 1, children }: AuthFr
           src={image}
           alt=""
           fill
-          priority
+          preload
           sizes="(min-width: 1024px) 620px, 0px"
           className={cn("object-cover", imageClassName)}
         />

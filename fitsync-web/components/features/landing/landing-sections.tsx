@@ -27,7 +27,7 @@ import { GoalTabs } from "./goal-tabs"
 const pill = "inline-flex items-center justify-center rounded-full text-[13px] font-semibold transition-colors"
 const primaryPill = cn(pill, "bg-primary px-[22px] py-3 text-primary-foreground shadow-glow hover:bg-primary-hover")
 const ghostPill = cn(pill, "border border-white/30 px-6 py-3.5 hover:border-white/60 hover:bg-white/5")
-const H2 = "font-heading font-semibold uppercase leading-[0.95] text-[44px] sm:text-[64px]"
+const H2 = "font-heading font-semibold uppercase text-[44px] sm:text-[64px] leading-[0.95] sm:leading-[0.95]"
 
 function Dim({ children, level = 55 }: { children: React.ReactNode; level?: 38 | 55 | 72 | 80 }) {
   const map = { 38: "text-foreground/38", 55: "text-foreground/55", 72: "text-foreground/72", 80: "text-foreground/80" }
@@ -102,9 +102,9 @@ export function LandingHero() {
           alt="Athlete in a grey t-shirt doing a barbell curl"
           width={900}
           height={1000}
-          priority
+          preload
           sizes="(min-width: 1024px) 780px, 100vw"
-          className="relative z-10 mx-auto mt-6 h-auto w-full max-w-[520px] lg:absolute lg:top-[110px] lg:left-1/2 lg:mt-0 lg:h-[860px] lg:w-auto lg:max-w-[92%] lg:-translate-x-1/2"
+          className="relative z-10 mx-auto mt-6 h-auto w-full max-w-[520px] lg:absolute lg:top-[40px] lg:left-1/2 lg:mt-0 lg:h-[860px] lg:w-auto lg:max-w-[92%] lg:-translate-x-1/2"
         />
       </div>
 

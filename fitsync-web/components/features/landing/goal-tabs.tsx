@@ -77,7 +77,7 @@ export function GoalTabs() {
 function ProgramCard({ card }: { card: Card }) {
   const img = IMAGES[card.id]
   return (
-    <article className="relative h-[460px] w-[300px] shrink-0 snap-center overflow-hidden rounded-[44px] border border-white/20 bg-card sm:h-[560px] sm:w-[420px]">
+    <article className="relative text-left h-[460px] w-[300px] shrink-0 snap-center overflow-hidden rounded-[44px] border border-white/20 bg-card sm:h-[560px] sm:w-[420px]">
       <Image src={img.src} alt={img.alt} fill sizes="420px" className="object-cover" />
       <div className="absolute inset-0 bg-linear-to-b from-black/45 via-transparent via-35% to-black/35" />
       <h3 className="absolute top-7 left-7 font-heading text-[34px] leading-none font-bold uppercase">{card.title}</h3>
