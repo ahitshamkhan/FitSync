@@ -1,0 +1,342 @@
+[
+  {
+    "id": "00effc6e-075f-5d68-a4c5-021ce4d6f5a2",
+    "name": "Barbell Bench Press",
+    "imageUrl": "/images/exercises/barbell-bench-press.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Triceps",
+      "Shoulders"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Intermediate",
+    "formSteps": [
+      "Lie on the bench with your eyes under the bar and feet flat on the floor.",
+      "Grip the bar slightly wider than shoulder width.",
+      "Unrack and lower the bar slowly to mid-chest.",
+      "Keep elbows at about 45 degrees from your body.",
+      "Press the bar back up until your arms are straight."
+    ],
+    "commonMistakes": [
+      "Bouncing the bar off the chest",
+      "Lifting the hips off the bench",
+      "Flaring the elbows out to 90 degrees"
+    ],
+    "recommendedSets": {
+      "strength": "5 x 3-5",
+      "muscleGain": "4 x 8-12",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "aec592c3-a195-520f-9acc-282b47f070ae",
+      "34c27a1a-d635-5919-a76a-efd0c04fa0ca"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "aec592c3-a195-520f-9acc-282b47f070ae",
+    "name": "Push Up",
+    "imageUrl": "/images/exercises/push-up.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Chest",
+    "secondaryMuscles": [
+      "Triceps",
+      "Core"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "formSteps": [
+      "Place hands slightly wider than shoulders.",
+      "Make a straight line from head to heels.",
+      "Lower your chest until it is just above the floor.",
+      "Push back up while keeping your body straight."
+    ],
+    "commonMistakes": [
+      "Sagging hips",
+      "Half repetitions",
+      "Head dropping forward"
+    ],
+    "recommendedSets": {
+      "strength": "5 x 5 (weighted)",
+      "muscleGain": "4 x 10-15",
+      "endurance": "3 x 20-30",
+      "fatLoss": "3 x 15-20"
+    },
+    "alternativeIds": [
+      "00effc6e-075f-5d68-a4c5-021ce4d6f5a2"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "6edb47cc-4537-5fe1-be77-28304d6cf8c4",
+    "name": "Barbell Back Squat",
+    "imageUrl": "/images/exercises/barbell-back-squat.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Legs",
+    "secondaryMuscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": "Barbell",
+    "difficulty": "Advanced",
+    "formSteps": [
+      "Rest the bar on your upper back, not your neck.",
+      "Stand with feet shoulder width apart, toes slightly out.",
+      "Brace your core and sit down and back.",
+      "Go down until thighs are at least parallel to the floor.",
+      "Drive up through your whole foot."
+    ],
+    "commonMistakes": [
+      "Knees caving inward",
+      "Heels lifting off the floor",
+      "Rounding the lower back"
+    ],
+    "recommendedSets": {
+      "strength": "5 x 3-5",
+      "muscleGain": "4 x 6-10",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "bde6528b-c15c-517a-b84e-509870651f0e",
+      "090ee7f2-476d-5a23-9398-2e217a68e461"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "bde6528b-c15c-517a-b84e-509870651f0e",
+    "name": "Goblet Squat",
+    "imageUrl": "/images/exercises/goblet-squat.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Legs",
+    "secondaryMuscles": [
+      "Glutes",
+      "Core"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "Beginner",
+    "formSteps": [
+      "Hold one dumbbell vertically at your chest.",
+      "Stand with feet shoulder width apart.",
+      "Squat down keeping your chest up and elbows inside your knees.",
+      "Stand back up by pushing through your heels."
+    ],
+    "commonMistakes": [
+      "Leaning too far forward",
+      "Not going deep enough"
+    ],
+    "recommendedSets": {
+      "strength": "4 x 6-8",
+      "muscleGain": "3 x 10-12",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "6edb47cc-4537-5fe1-be77-28304d6cf8c4",
+      "090ee7f2-476d-5a23-9398-2e217a68e461"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "090ee7f2-476d-5a23-9398-2e217a68e461",
+    "name": "Walking Lunge",
+    "imageUrl": "/images/exercises/walking-lunge.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Legs",
+    "secondaryMuscles": [
+      "Glutes"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "Intermediate",
+    "formSteps": [
+      "Hold a dumbbell in each hand at your sides.",
+      "Take a long step forward.",
+      "Lower until both knees are bent about 90 degrees.",
+      "Push off the front foot and step into the next lunge."
+    ],
+    "commonMistakes": [
+      "Front knee going far past the toes",
+      "Short steps",
+      "Leaning the upper body forward"
+    ],
+    "recommendedSets": {
+      "strength": "4 x 6 each leg",
+      "muscleGain": "3 x 10 each leg",
+      "endurance": "3 x 20 each leg",
+      "fatLoss": "3 x 12 each leg"
+    },
+    "alternativeIds": [
+      "bde6528b-c15c-517a-b84e-509870651f0e"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "e7511b82-4fe2-507a-8287-5e713fe05309",
+    "name": "Pull Up",
+    "imageUrl": "/images/exercises/pull-up.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps",
+      "Shoulders"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "Advanced",
+    "formSteps": [
+      "Hang from the bar with hands slightly wider than shoulders.",
+      "Pull your shoulder blades down and back.",
+      "Pull up until your chin is over the bar.",
+      "Lower slowly to a full hang."
+    ],
+    "commonMistakes": [
+      "Swinging or kicking the legs",
+      "Not going all the way down",
+      "Shrugging the shoulders"
+    ],
+    "recommendedSets": {
+      "strength": "5 x 3-5 (weighted)",
+      "muscleGain": "4 x 6-10",
+      "endurance": "3 x max",
+      "fatLoss": "3 x 8-10"
+    },
+    "alternativeIds": [
+      "821c927e-3046-5210-826f-717922628206",
+      "b52ee213-4a76-5780-a3bb-61ba7650e11c"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "821c927e-3046-5210-826f-717922628206",
+    "name": "Seated Cable Row",
+    "imageUrl": "/images/exercises/seated-cable-row.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps"
+    ],
+    "equipment": "Cable",
+    "difficulty": "Beginner",
+    "formSteps": [
+      "Sit with feet on the platform and knees slightly bent.",
+      "Hold the handle with straight arms and a straight back.",
+      "Pull the handle to your belly, squeezing your shoulder blades.",
+      "Return slowly until your arms are straight."
+    ],
+    "commonMistakes": [
+      "Rocking the body back and forth",
+      "Rounding the back",
+      "Pulling with the arms only"
+    ],
+    "recommendedSets": {
+      "strength": "4 x 6-8",
+      "muscleGain": "4 x 10-12",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "e7511b82-4fe2-507a-8287-5e713fe05309",
+      "b52ee213-4a76-5780-a3bb-61ba7650e11c"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "b52ee213-4a76-5780-a3bb-61ba7650e11c",
+    "name": "Bent Over Dumbbell Row",
+    "imageUrl": "/images/exercises/bent-over-dumbbell-row.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Back",
+    "secondaryMuscles": [
+      "Biceps",
+      "Core"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "Intermediate",
+    "formSteps": [
+      "Hold dumbbells and hinge at the hips until your back is nearly flat.",
+      "Let the arms hang straight down.",
+      "Row the dumbbells to your hips.",
+      "Lower them slowly with control."
+    ],
+    "commonMistakes": [
+      "Rounding the back",
+      "Standing too upright",
+      "Jerking the weight up"
+    ],
+    "recommendedSets": {
+      "strength": "4 x 6-8",
+      "muscleGain": "4 x 8-12",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "821c927e-3046-5210-826f-717922628206"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "34c27a1a-d635-5919-a76a-efd0c04fa0ca",
+    "name": "Dumbbell Shoulder Press",
+    "imageUrl": "/images/exercises/dumbbell-shoulder-press.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Shoulders",
+    "secondaryMuscles": [
+      "Triceps"
+    ],
+    "equipment": "Dumbbell",
+    "difficulty": "Intermediate",
+    "formSteps": [
+      "Sit on a bench with back support, dumbbells at shoulder height.",
+      "Press the dumbbells up until arms are straight.",
+      "Lower them slowly back to shoulder height."
+    ],
+    "commonMistakes": [
+      "Arching the lower back",
+      "Pressing the dumbbells forward instead of up"
+    ],
+    "recommendedSets": {
+      "strength": "5 x 4-6",
+      "muscleGain": "4 x 8-12",
+      "endurance": "3 x 15-20",
+      "fatLoss": "3 x 12-15"
+    },
+    "alternativeIds": [
+      "aec592c3-a195-520f-9acc-282b47f070ae"
+    ],
+    "status": "Active"
+  },
+  {
+    "id": "003afa7e-8a1c-5d4f-9e40-421acd9c509f",
+    "name": "Plank",
+    "imageUrl": "/images/exercises/plank.jpg",
+    "videoUrl": null,
+    "primaryMuscle": "Core",
+    "secondaryMuscles": [
+      "Shoulders"
+    ],
+    "equipment": "Bodyweight",
+    "difficulty": "Beginner",
+    "formSteps": [
+      "Rest on your forearms with elbows under your shoulders.",
+      "Make a straight line from head to heels.",
+      "Squeeze your stomach and glutes.",
+      "Hold the position and breathe normally."
+    ],
+    "commonMistakes": [
+      "Hips too high or sagging",
+      "Holding your breath",
+      "Looking up"
+    ],
+    "recommendedSets": {
+      "strength": "3 x 30 s",
+      "muscleGain": "3 x 45 s",
+      "endurance": "3 x 60-90 s",
+      "fatLoss": "3 x 45 s"
+    },
+    "alternativeIds": [
+      "aec592c3-a195-520f-9acc-282b47f070ae"
+    ],
+    "status": "Active"
+  }
+]
