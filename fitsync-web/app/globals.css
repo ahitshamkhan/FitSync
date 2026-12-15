@@ -25,7 +25,9 @@
   --secondary: #17171a; /* inputs, icon buttons, top bar controls */
   --muted: #1f1f23; /* quiet fills, skeleton base */
   --accent: #1f1f23; /* hover surface (shadcn meaning, NOT the brand colour) */
-  --accent-strong: #26262b; /* second hover level */
+  --accent-strong: #26262b; /* second hover level, progress track */
+  --selected: #34343a; /* selected segment in a segmented control */
+  --sunken: #121214; /* recessed tracks: segmented control, inset rows */
   --overlay: rgb(5 5 7 / 0.72); /* dialog backdrop */
 
   /* Text */
@@ -45,6 +47,7 @@
   --primary-foreground: #0e0e10; /* text on orange */
   --link-hover: #ff8a55;
   --teal: #1fb5a3; /* second brand colour: water, positive states */
+  --teal-text: #3fd3c0; /* text on teal-tinted buttons */
 
   /* Status */
   --warning: #f5a524;
@@ -64,6 +67,7 @@
   --chart-3: #f5a524;
   --chart-4: #c9c9ce;
   --chart-5: #5c5c63;
+  --chart-grid: #222226; /* hairline gridlines inside charts */
 
   /* Sidebar */
   --sidebar: #0a0a0c;
@@ -97,12 +101,15 @@
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
   --color-accent-strong: var(--accent-strong);
+  --color-selected: var(--selected);
+  --color-sunken: var(--sunken);
   --color-accent-foreground: var(--accent-foreground);
   --color-soft-foreground: var(--soft-foreground);
   --color-subtle-foreground: var(--subtle-foreground);
   --color-disabled-foreground: var(--disabled-foreground);
   --color-link-hover: var(--link-hover);
   --color-teal: var(--teal);
+  --color-teal-text: var(--teal-text);
   --color-warning: var(--warning);
   --color-destructive: var(--destructive);
   --color-destructive-text: var(--destructive-text);
@@ -117,6 +124,7 @@
   --color-chart-3: var(--chart-3);
   --color-chart-4: var(--chart-4);
   --color-chart-5: var(--chart-5);
+  --color-chart-grid: var(--chart-grid);
   --color-sidebar: var(--sidebar);
   --color-sidebar-foreground: var(--sidebar-foreground);
   --color-sidebar-primary: var(--sidebar-primary);
