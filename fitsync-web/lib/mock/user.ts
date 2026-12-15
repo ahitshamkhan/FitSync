@@ -3,11 +3,11 @@ import type { CurrentUser, DailyTargets, Notification } from "@/lib/types/user"
 export const currentUser: CurrentUser = {
   id: "u-1001",
   fullName: "Ali Raza",
-  email: "ali.raza@example.com",
+  email: "ali.raza@gmail.com",
   role: "Member",
   gender: "Male",
-  dateOfBirth: "1998-04-12",
-  heightCm: 178,
+  dateOfBirth: "1998-03-22",
+  heightCm: 180,
   photoUrl: null,
   memberSince: "2026-03-02",
 }

@@ -12,9 +12,10 @@ import { EmptyState } from "@/components/ui/empty-state"
 // and delete this folder when the list is empty.
 const SOON: Record<string, string> = {
   "workouts/session": "Live workout",
-  progress: "Progress",
-  "my-coach": "My coach",
-  assistant: "AI assistant",
+  "progress/body": "Body metrics",
+  "progress/goals": "Goals",
+  "progress/photos": "Progress photos",
+  "my-coach/messages": "Coach messages",
   community: "Community",
   membership: "Membership",
   support: "Feedback & complaints",

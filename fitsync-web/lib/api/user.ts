@@ -3,7 +3,7 @@ import * as mock from "@/lib/mock/user"
 import type { CurrentUser, DailyTargets, Notification } from "@/lib/types/user"
 
 export function getCurrentUser(): Promise<CurrentUser> {
-  return USE_MOCKS ? fromMock(mock.currentUser) : apiGet("/me")
+  return USE_MOCKS ? fromMock(mock.currentUser) : apiGet("/users/me")
 }
 
 export function getDailyTargets(): Promise<DailyTargets> {
